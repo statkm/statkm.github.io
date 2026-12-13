@@ -57,7 +57,7 @@ function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <BrowserRouter basename="/XM">
+      <BrowserRouter>
         <Box sx={{ display: 'flex', minHeight: '100vh', width: '100%' }}>
           <Drawer open={drawerOpen} />
           <Box sx={{ display: 'flex', flexDirection: 'column', flexGrow: 1, minWidth: 0 }}>

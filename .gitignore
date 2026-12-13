@@ -71,3 +71,6 @@ build/
 *.tar.gz
 *.tgz
 *.tar.xz
+
+# Claude Code skills (local only)
+.claude/skills/

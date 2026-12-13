@@ -1,3 +1,3 @@
-# XM.github.io
+# statkm.github.io
 
-[site](https://statkm.github.io/XM/)
+[site](https://statkm.github.io/)
