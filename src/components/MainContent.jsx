@@ -17,13 +17,13 @@ function MainContent() {
       sx={{
         flexGrow: 1,
         bgcolor: 'background.default',
-        py: 6,
+        py: { xs: 2, sm: 6 },
       }}
     >
-      <Container maxWidth="md">
+      <Container maxWidth="md" sx={{ px: { xs: 1, sm: 3 } }}>
         {/* Welcome Section */}
-        <Paper sx={{ p: 4, mb: 4 }}>
-          <Typography variant="h4" gutterBottom sx={{ fontWeight: 600, color: 'primary.main' }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 }, mb: { xs: 2, sm: 4 } }}>
+          <Typography variant="h4" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', fontSize: { xs: '1.6rem', sm: '2.125rem' } }}>
             Welcome to Kotaro MIZUMA's page!!
           </Typography>
           <Typography variant="h5" sx={{ fontWeight: 500, mb: 3 }}>
@@ -57,7 +57,7 @@ function MainContent() {
         </Paper>
 
         {/* Affiliation Section */}
-        <Paper sx={{ p: 4, mb: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 }, mb: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Affiliation
           </Typography>
@@ -83,7 +83,7 @@ function MainContent() {
         </Paper>
 
         {/* Research Theme Section */}
-        <Paper sx={{ p: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Research Theme
           </Typography>

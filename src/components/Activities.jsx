@@ -11,12 +11,12 @@ function Activities() {
       sx={{
         flexGrow: 1,
         bgcolor: 'background.default',
-        py: 6,
+        py: { xs: 2, sm: 6 },
       }}
     >
-      <Container maxWidth="md">
+      <Container maxWidth="md" sx={{ px: { xs: 1, sm: 3 } }}>
         {/* International Conferences Section */}
-        <Paper sx={{ p: 4, mb: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 }, mb: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             International Conferences
           </Typography>
@@ -65,7 +65,7 @@ function Activities() {
         </Paper>
 
         {/* Domestic Conferences Section */}
-        <Paper sx={{ p: 4, mb: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 }, mb: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Domestic Conferences
           </Typography>
@@ -166,7 +166,7 @@ function Activities() {
         </Paper>
 
         {/* Talks Section */}
-        <Paper sx={{ p: 4, mb: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 }, mb: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Talks
           </Typography>
@@ -269,7 +269,7 @@ function Activities() {
         </Paper>
 
         {/* Others Section */}
-        <Paper sx={{ p: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Others
           </Typography>

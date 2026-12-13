@@ -12,12 +12,12 @@ function Papers() {
       sx={{
         flexGrow: 1,
         bgcolor: 'background.default',
-        py: 6,
+        py: { xs: 2, sm: 6 },
       }}
     >
-      <Container maxWidth="md">
+      <Container maxWidth="md" sx={{ px: { xs: 1, sm: 3 } }}>
         {/* Accepted Papers Section */}
-        <Paper sx={{ p: 4, mb: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 }, mb: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Accepted Papers
           </Typography>
@@ -64,7 +64,7 @@ function Papers() {
         </Paper>
 
         {/* Working Papers Section */}
-        <Paper sx={{ p: 4, mb: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 }, mb: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Working Papers
           </Typography>
@@ -80,7 +80,7 @@ function Papers() {
         </Paper>
 
         {/* Patent Section */}
-        <Paper sx={{ p: 4 }}>
+        <Paper sx={{ p: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
             Patent
           </Typography>

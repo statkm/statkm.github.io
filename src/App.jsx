@@ -1,6 +1,7 @@
 import Box from '@mui/material/Box'
 import CssBaseline from '@mui/material/CssBaseline'
 import { createTheme, ThemeProvider } from '@mui/material/styles'
+import useMediaQuery from '@mui/material/useMediaQuery'
 import { useMemo, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import Activities from './components/Activities'
@@ -10,19 +11,28 @@ import MainContent from './components/MainContent'
 import Papers from './components/Papers'
 import Footer from './components/Footer'
 
+// md (900px) 未満はスマホ・タブレット扱い
+const MOBILE_QUERY = '(max-width:899.95px)'
+
 function App() {
   const [mode, setMode] = useState(() => {
     const prefersDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches
     return prefersDarkMode ? 'dark' : 'light'
   })
-  const [drawerOpen, setDrawerOpen] = useState(true)
+  const isMobile = useMediaQuery(MOBILE_QUERY, { noSsr: true })
+  const [desktopOpen, setDesktopOpen] = useState(true)
+  const [mobileOpen, setMobileOpen] = useState(false)
 
   const toggleColorMode = () => {
     setMode((prevMode) => (prevMode === 'light' ? 'dark' : 'light'))
   }
 
   const toggleDrawer = () => {
-    setDrawerOpen((prev) => !prev)
+    if (isMobile) {
+      setMobileOpen((prev) => !prev)
+    } else {
+      setDesktopOpen((prev) => !prev)
+    }
   }
 
   const theme = useMemo(
@@ -50,6 +60,14 @@ function App() {
                 },
               }),
         },
+        components: {
+          MuiCssBaseline: {
+            styleOverrides: {
+              // 長い URL や英単語で横スクロールが出ないようにする
+              body: { overflowWrap: 'break-word' },
+            },
+          },
+        },
       }),
     [mode]
   )
@@ -59,7 +77,11 @@ function App() {
       <CssBaseline />
       <BrowserRouter>
         <Box sx={{ display: 'flex', minHeight: '100vh', width: '100%' }}>
-          <Drawer open={drawerOpen} />
+          <Drawer
+            isMobile={isMobile}
+            open={isMobile ? mobileOpen : desktopOpen}
+            onClose={() => setMobileOpen(false)}
+          />
           <Box sx={{ display: 'flex', flexDirection: 'column', flexGrow: 1, minWidth: 0 }}>
             <Header mode={mode} toggleColorMode={toggleColorMode} toggleDrawer={toggleDrawer} />
             <Routes>

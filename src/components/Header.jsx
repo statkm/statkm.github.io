@@ -29,13 +29,13 @@ function Header({ mode, toggleColorMode, toggleDrawer }) {
       position="static"
       elevation={1}
     >
-      <Container maxWidth="lg">
+      <Container maxWidth="lg" sx={{ px: { xs: 1, sm: 2 } }}>
         <Toolbar disableGutters>
           <IconButton
             color="inherit"
             onClick={toggleDrawer}
             edge="start"
-            sx={{ mr: 2 }}
+            sx={{ mr: { xs: 1, sm: 2 } }}
           >
             <MenuIcon />
           </IconButton>
@@ -46,6 +46,8 @@ function Header({ mode, toggleColorMode, toggleDrawer }) {
               flexGrow: 1,
               fontWeight: 600,
               py: 1,
+              fontSize: { xs: '1.05rem', sm: '1.5rem' },
+              lineHeight: 1.3,
             }}
           >
             {getTitle()}

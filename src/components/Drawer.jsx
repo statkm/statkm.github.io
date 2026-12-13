@@ -18,10 +18,10 @@ const menuItems = [
   { text: 'Papers', icon: <DescriptionIcon />, path: '/papers' },
 ]
 
-function Drawer({ open }) {
+function Drawer({ open, isMobile, onClose }) {
   const location = useLocation()
 
-  if (!open) {
+  if (!isMobile && !open) {
     return null
   }
 
@@ -45,6 +45,7 @@ function Drawer({ open }) {
             <ListItemButton
               component={Link}
               to={item.path}
+              onClick={isMobile ? onClose : undefined}
               selected={location.pathname === item.path}
               sx={{
                 '&.Mui-selected': {
@@ -74,10 +75,12 @@ function Drawer({ open }) {
 
   return (
     <MuiDrawer
-      variant="persistent"
+      variant={isMobile ? 'temporary' : 'persistent'}
       open={open}
+      onClose={onClose}
+      ModalProps={{ keepMounted: true }}
       sx={{
-        width: drawerWidth,
+        width: isMobile ? 'auto' : drawerWidth,
         flexShrink: 0,
         '& .MuiDrawer-paper': {
           width: drawerWidth,
