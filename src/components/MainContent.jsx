@@ -2,10 +2,8 @@ import EmailIcon from '@mui/icons-material/Email'
 import FaceIcon from '@mui/icons-material/Face'
 import LinkedInIcon from '@mui/icons-material/LinkedIn'
 import LocationOnIcon from '@mui/icons-material/LocationOn'
-import SchoolIcon from '@mui/icons-material/School'
 import Box from '@mui/material/Box'
 import Container from '@mui/material/Container'
-import Divider from '@mui/material/Divider'
 import Link from '@mui/material/Link'
 import Paper from '@mui/material/Paper'
 import Typography from '@mui/material/Typography'
@@ -45,11 +43,6 @@ function MainContent() {
             <Typography variant="body2" sx={{ ml: 4, display: 'flex', alignItems: 'center', gap: 1 }}>
               kotaro.mizuma19 [at] gmail.com (private<FaceIcon fontSize="small" color="action" />)
             </Typography>
-            {/*
-            <Typography variant="body2" sx={{ ml: 4, display: 'flex', alignItems: 'center', gap: 1 }}>
-              mizuma [at] sigmath.es.osaka-u.ac.jp (academic<SchoolIcon fontSize="small" color="action" />)
-            </Typography>
-            */}
             <Typography variant="caption" color="text.secondary" sx={{ ml: 4, mt: 1, display: 'block', fontStyle: 'italic' }}>
               Note: [at] should be replaced with @ to avoid spam bots.
             </Typography>

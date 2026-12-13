@@ -85,11 +85,9 @@ function App() {
           <Box sx={{ display: 'flex', flexDirection: 'column', flexGrow: 1, minWidth: 0 }}>
             <Header mode={mode} toggleColorMode={toggleColorMode} toggleDrawer={toggleDrawer} />
             <Routes>
-              <Route path="/" element={<Navigate to="/home/" replace />} />
+              <Route path="/" element={<Navigate to="/home" replace />} />
               <Route path="/home" element={<MainContent />} />
-              <Route path="/home/" element={<MainContent />} />
               <Route path="/activities" element={<Activities />} />
-              <Route path="/biography" element={<Box sx={{ p: 4 }}>Biography Page</Box>} />
               <Route path="/papers" element={<Papers />} />
             </Routes>
             <Footer />

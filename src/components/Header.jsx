@@ -6,11 +6,9 @@ import Container from '@mui/material/Container'
 import IconButton from '@mui/material/IconButton'
 import Toolbar from '@mui/material/Toolbar'
 import Typography from '@mui/material/Typography'
-import { useTheme } from '@mui/material/styles'
 import { useLocation } from 'react-router-dom'
 
 function Header({ mode, toggleColorMode, toggleDrawer }) {
-  const theme = useTheme()
   const location = useLocation()
 
   const getTitle = () => {
