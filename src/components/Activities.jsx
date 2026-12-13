@@ -268,18 +268,36 @@ function Activities() {
           </Box>
         </Paper>
 
-        {/* Others Section */}
+        {/* Academic Service Section (査読・座長) */}
         <Paper sx={{ p: { xs: 2, sm: 4 } }}>
           <Typography variant="h5" gutterBottom sx={{ fontWeight: 600, color: 'primary.main', mb: 3 }}>
-            Others
+            Academic Service
           </Typography>
 
-          <Typography variant="body2">
-            ■ 座長. 「医学統計（１）」{' '}
-            <Link href="https://confit.atlas.jp/guide/event/jfssa2023/top" target="_blank" rel="noopener">
-              2023年度統計関連学会連合大会
-            </Link>.
+          <Typography variant="subtitle1" sx={{ fontWeight: 600, mb: 1 }}>
+            Peer Review
           </Typography>
+          <Box component="ul" sx={{ pl: 2, mt: 0, mb: 3 }}>
+            <Box component="li">
+              <Typography variant="body2">
+                <em>Statistics in Medicine</em> (2026–present)
+              </Typography>
+            </Box>
+          </Box>
+
+          <Typography variant="subtitle1" sx={{ fontWeight: 600, mb: 1 }}>
+            Session Chair
+          </Typography>
+          <Box component="ul" sx={{ pl: 2, my: 0 }}>
+            <Box component="li">
+              <Typography variant="body2">
+                "Medical Statistics (1)",{' '}
+                <Link href="https://confit.atlas.jp/guide/event/jfssa2023/top" target="_blank" rel="noopener">
+                  2023 Japanese Joint Statistical Meeting
+                </Link>.
+              </Typography>
+            </Box>
+          </Box>
         </Paper>
       </Container>
     </Box>
